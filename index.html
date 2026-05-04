@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Task Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Smart Task Tracker</h1>
+
+    <input type="text" id="taskInput" placeholder="Enter task">
+
+    <select id="taskType">
+        <option value="daily">Daily</option>
+        <option value="weekly">Weekly</option>
+        <option value="monthly">Monthly</option>
+    </select>
+
+    <button onclick="addTask()">Add</button>
+
+    <h3>📊 Productivity</h3>
+    <p id="productivity"></p>
+
+    <h3>Daily Tasks</h3>
+    <ul id="dailyList"></ul>
+
+    <h3>Weekly Tasks</h3>
+    <ul id="weeklyList"></ul>
+
+    <h3>Monthly Tasks</h3>
+    <ul id="monthlyList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
